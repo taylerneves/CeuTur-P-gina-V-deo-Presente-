@@ -27,6 +27,6 @@ h1{font-size:24px;line-height:1.25}
 .foot{font-size:12px;line-height:1.5;opacity:.65;text-align:center}
 .offer{gap:2px}
 .offer small{color:var(--yellow);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-.price{font-size:56px;font-weight:800;line-height:1;color:var(--yellow);text-shadow:0 0 34px rgba(255,201,40,.45)}
+.price{font-size:40px;font-weight:800;line-height:1;color:var(--yellow);text-shadow:0 0 34px rgba(255,201,40,.45)}
 .offer span{font-size:18px;font-weight:700;line-height:1.25}
 .lead b{color:var(--yellow)}
