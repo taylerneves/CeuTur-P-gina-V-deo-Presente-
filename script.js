@@ -1,5 +1,5 @@
 const WHATSAPP = '5569984107044';
-const MESSAGE = 'Eu amei o presente! Quero resgatar meu desconto de R$ 50.';
+const MESSAGE = 'Eu amei o presente! Quero resgatar meu desconto de R$50.';
 document.getElementById('wa').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MESSAGE)}`;
 
 const vid = document.getElementById('vid');
